@@ -64,25 +64,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1]( Module Code: CO452: Programming Concepts
-Credits: 0
-
- Module Code: CO452: Programming Concepts
-Credits: 15
-
- --------------------------------
-   App211: Course Details
- --------------------------------
-
- Course Code: BB1BMI1: BSc Business Management and Information Technology
- --------------------------------
-   App211: Course Details
- --------------------------------
-
- Course Code: BB1BMI1: BSc Business Management and Information Technology
- Module Code: CO452: Programming Concepts
-Credits: 15
-)
+[Tests Stage 1]( https://github.com/BNU-CO452/bluej-apps21-eunitaaaaa/blob/master/app211-enrollments/tests/Testing%20Stage%202) 
 [Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
