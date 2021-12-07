@@ -60,9 +60,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-Test 2: (https://github.com/BNU-CO452/bluej-apps21-eunitaaaaa/blob/master/app211-enrollments/tests/Testing%20stage%202.png)  
-
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-eunitaaaaa/blob/master/app211-enrollments/tests/Testing%20stage%202.png)    
 
 *To be replaced by links to the students own text files*        
 
